@@ -38,6 +38,4 @@ The schema is intentionally analytics-friendly to support aggregation, filtering
 - Relational Database Design
 - Data Modeling & Schema Design
 
----
 
-## 📁 Project Structure
